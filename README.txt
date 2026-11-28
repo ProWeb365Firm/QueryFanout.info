@@ -17,10 +17,8 @@ What was done
 - All "HOMEiA" references (including "HOMEiA's" and "HOMEiA.com", plus the page title,
   meta description, image alt text and the decorative banner watermark) were replaced
   with "QueryFanout". All other copy is reproduced verbatim.
-- The page is set to noindex/nofollow: <meta name="robots" content="noindex, nofollow">.
+- The page is set to index/follow: <meta name="robots" content="index, follow" />.
   There is no canonical link, sitemap reference, Open Graph or Twitter meta tag.
-  All remaining links carry rel="nofollow" (rel="nofollow noopener noreferrer" would be
-  used for any target="_blank" link; none remain).
 - Links to other pages of the original site (breadcrumb "Home", the three package
   buttons and "fill out the application form") were neutralized: the visible text and
   styling are kept but the href was removed. Links to this page's own #packages section
@@ -32,7 +30,7 @@ Contents
 --------
 index.html   The converted page (embedded CSS, inline vanilla JS for the FAQ accordion
              and smooth in-page anchor scrolling, relative images/... paths,
-             noindex/nofollow).
+             index/follow).
 images/      All 20 images used by the original page, downloaded from the original
              URLs (19 <img> elements + 1 CSS background image for the hero).
 README.txt   This file.
